@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3339770,
+    name: 'Mellie',
+    email: 'Dan78@yahoo.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Ardith',
+    last_name: 'Anderson',
+    company: 'Smitham, Beahan and Beer',
+    address1: '9261 Nienow Cliff',
+    address2: 'Suite 671',
+    country: 'India',
+    state: 'Georgia',
+    city: 'Michelmouth',
+    zipcode: '86763'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
