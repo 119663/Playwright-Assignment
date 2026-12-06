@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3357717,
+    name: 'Merl',
+    email: 'Mary48@yahoo.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Darrel',
+    last_name: 'Fahey',
+    company: "O'Conner Inc",
+    address1: '87205 S Center Street',
+    address2: 'Apt. 386',
+    country: 'India',
+    state: 'Oklahoma',
+    city: 'Pawtucket',
+    zipcode: '02333'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
