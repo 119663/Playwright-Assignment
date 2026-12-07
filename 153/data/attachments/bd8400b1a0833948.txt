@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3363934,
+    name: 'Lorraine',
+    email: 'Joe.Cronin33@yahoo.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Magdalen',
+    last_name: 'Jacobi',
+    company: "O'Reilly, Corkery and Cremin",
+    address1: '781 Milton Road',
+    address2: 'Apt. 405',
+    country: 'India',
+    state: 'Nebraska',
+    city: 'Margieborough',
+    zipcode: '33796'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
