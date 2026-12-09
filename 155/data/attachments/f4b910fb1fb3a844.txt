@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3378212,
+    name: 'Lilla',
+    email: 'Amy42@gmail.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Christina',
+    last_name: 'Hammes',
+    company: 'Runte LLC',
+    address1: '545 Kennedy Dale',
+    address2: 'Suite 759',
+    country: 'India',
+    state: 'Oregon',
+    city: 'North Vickystead',
+    zipcode: '31032'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }

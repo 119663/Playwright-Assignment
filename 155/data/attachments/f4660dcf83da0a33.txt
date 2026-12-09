@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3378199,
+    name: 'Betsy',
+    email: 'Marlon_Lueilwitz23@hotmail.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Marina',
+    last_name: "O'Reilly",
+    company: 'Kertzmann Group',
+    address1: '30894 Kiarra Station',
+    address2: 'Suite 595',
+    country: 'India',
+    state: 'Alabama',
+    city: 'South Damienbury',
+    zipcode: '58652'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
