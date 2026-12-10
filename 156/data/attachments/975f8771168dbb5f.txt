@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3385151,
+    name: 'Rodger',
+    email: 'Andreanne31@yahoo.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Gertrude',
+    last_name: 'Orn',
+    company: 'Dach and Sons',
+    address1: '735 Steuber Light',
+    address2: 'Apt. 470',
+    country: 'India',
+    state: 'Maine',
+    city: 'Fort Betsyside',
+    zipcode: '84687'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
