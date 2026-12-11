@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3390775,
+    name: 'Eddie',
+    email: 'Wilson.Block@hotmail.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Sterling',
+    last_name: 'Pacocha',
+    company: 'Hodkiewicz, Stracke and Greenholt',
+    address1: '84224 Well Lane',
+    address2: 'Suite 865',
+    country: 'India',
+    state: 'New Hampshire',
+    city: 'South Stanley',
+    zipcode: '06489'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
