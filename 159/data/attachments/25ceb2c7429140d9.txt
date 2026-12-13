@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3398714,
+    name: 'Genevieve',
+    email: 'Sherri83@yahoo.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Maureen',
+    last_name: 'Hettinger',
+    company: 'Keebler, Douglas and Stamm',
+    address1: '12433 E Park Avenue',
+    address2: 'Suite 884',
+    country: 'India',
+    state: 'Pennsylvania',
+    city: 'South Theodoreworth',
+    zipcode: '24061-7373'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
