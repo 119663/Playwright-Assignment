@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3410504,
+    name: 'Erin',
+    email: 'Elta0@yahoo.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Mac',
+    last_name: 'Ziemann',
+    company: 'Reinger, Wilkinson and Shields-Beier',
+    address1: '710 Mohr Manor',
+    address2: 'Apt. 745',
+    country: 'India',
+    state: 'Georgia',
+    city: 'Stephaniecester',
+    zipcode: '67913'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
