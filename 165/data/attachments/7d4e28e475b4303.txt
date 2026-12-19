@@ -1,0 +1,24 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3430093,
+    name: 'Percy',
+    email: 'Walton_Stanton@hotmail.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Levi',
+    last_name: 'Kling',
+    company: 'Skiles - Swaniawski',
+    address1: '53038 The Paddock',
+    address2: 'Suite 661',
+    country: 'India',
+    state: 'New Jersey',
+    city: 'North Stephon',
+    zipcode: '53044-6233'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }

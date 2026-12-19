@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3430094,
+    name: 'Noel',
+    email: 'Lowell_Bahringer63@gmail.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Brianne',
+    last_name: 'Volkman',
+    company: 'Marquardt and Sons',
+    address1: '79553 Laila Meadow',
+    address2: 'Suite 716',
+    country: 'India',
+    state: 'California',
+    city: 'Erikaview',
+    zipcode: '38667-5123'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
