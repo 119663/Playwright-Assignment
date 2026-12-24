@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3460930,
+    name: 'Lillie',
+    email: 'Aurelia.Greenholt29@hotmail.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Paulette',
+    last_name: 'Von-Hyatt',
+    company: 'Flatley - Beier',
+    address1: '70850 Steven Burgs',
+    address2: 'Suite 603',
+    country: 'India',
+    state: 'North Dakota',
+    city: 'Fort Christop',
+    zipcode: '15752-7248'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
