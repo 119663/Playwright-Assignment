@@ -1,0 +1,30 @@
+{ responseCode: 201, message: 'User created!' }
+{ responseCode: 200, message: 'User updated!' }
+{
+  responseCode: 200,
+  user: {
+    id: 3473634,
+    name: 'Claire',
+    email: 'Gerhard64@yahoo.com',
+    title: 'Mr',
+    birth_day: '10',
+    birth_month: 'May',
+    birth_year: '1990',
+    first_name: 'Nicole',
+    last_name: 'Block',
+    company: 'Rosenbaum - Howell',
+    address1: '5212 Keebler Shores',
+    address2: 'Apt. 784',
+    country: 'India',
+    state: 'Montana',
+    city: 'Cruickshankside',
+    zipcode: '28480'
+  }
+}
+{ responseCode: 200, message: 'User exists!' }
+{ responseCode: 404, message: 'User not found!' }
+{
+  responseCode: 400,
+  message: 'Bad request, email or password parameter is missing in POST request.'
+}
+{ responseCode: 200, message: 'Account deleted!' }
